@@ -1,6 +1,6 @@
 # Hi, I'm Abdullah👋
 
-I'm a second-year Computer Science student at the University of Calgary, with a minor in Statistics and a concentration in Software Engineering. I'm interested in back-end development and applied machine learning, especially tools that help people make sense of data.💻
+I'm a second-year Computer Science student at the University of Calgary, with a minor in Statistics and a concentration in Software Engineering. I'm interested in back-end development and applied machine learning, especially tools that help people make sense of data.
 
 I'm looking for **internships and co-ops from May 2027 onward** in software engineering, data engineering, or applied AI/ML.📈
 
